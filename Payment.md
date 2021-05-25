@@ -10,8 +10,8 @@ Payment object contains all relevant information about a single payment. API met
 | ------------- | --------------- | ------------- |
 | id  | private string | Unique ID of payment |
 | amount | private float | Amount charged |
-| currency | private string | Three letter [ISO](https://www.xe.com/iso4217.php) currency code |
-| created | private string | Payment creation time as defined in [RFC 3339](https://datatracker.ietf.org/doc/html/rfc3339#section-5.6) Section 5.6. UTC timezone. |
+| currency | private string | Three letter [ISO](https://www.xe.com/iso4217.php){:target="_blank"} currency code |
+| created | private string | Payment creation time as defined in [RFC 3339](https://datatracker.ietf.org/doc/html/rfc3339#section-5.6){:target="_blank"} Section 5.6. UTC timezone. |
 | type | private string | Can be either "authorization" or "purchase" |
 | live | private boolean | True if payment made in live mode. False if test mode. |
 | settle | private boolean optional |  |
@@ -19,7 +19,7 @@ Payment object contains all relevant information about a single payment. API met
 | error | private string | Returned only if status is declined. Provide human readable information on cause of fail. |
 | orderId | private string | Must be between 2 and 50 character. Provided by merchant. |
 | description | private string | Maximum 255 characters |
-| country | private string | Country of customer. [ISO 3166-2 alpha-2](https://www.iban.com/country-codes) country code. |
+| country | private string | Country of customer. [ISO 3166-2 alpha-2](https://www.iban.com/country-codes){:target="_blank"} country code. |
 | paymentMethod | private string | Can be either "card" or "recurring" |
 | paymentInstrument | private [PaymentInstrumentInterface](PaymentInstrumentInterface) | Instrument describing payment method |
 | authorizeData | private string | Used to provide authenticate on older versions. This parameter is deprecated. |
