@@ -13,6 +13,9 @@ $ php composer.phar require cardinity/cardinity-sdk-php
 You can download the [latest release](https://github.com/cardinity/cardinity-sdk-php/releases/latest) file starting with ```cardinity-sdk-php-*.zip```.
 
 
+### Quick start
+If you are just looking for creating a payment please refer to the [Quickstart](Quickstart). 
+
 ### SDK Classes
 |           |
 | ------------- |
