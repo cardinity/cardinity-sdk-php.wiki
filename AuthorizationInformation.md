@@ -46,7 +46,7 @@ To finish the 3D secure authorization HTTP post must be called to the acs url.
       </p>
       <form name="ThreeDForm" method="POST" action="{$authorizationInformation->getUrl()}">
           <button type=submit>Click Here</button>
-          <input type="hidden" name="$authorizationInformation->getData()" value="{data}" />
+          <input type="hidden" name="PaReq" value="{$authorizationInformation->getData()}" />
           <input type="hidden" name="TermUrl" value="{your_callback_url}" />
           <input type="hidden" name="MD" value="{your_identifier}" />
       </form>
