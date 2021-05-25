@@ -11,7 +11,7 @@ To void an authorized payment you use a [VoidPayment](VoidPayment) object. You c
 | ------------- | --------------- | ------------- |
 | id  | private string | Unique ID of payment |
 | type | private string | Can be either "authorization" or "purchase" |
-| created | private string | Payment creation time as defined in RFC 3339 Section 5.6. UTC timezone. |
+| created | private string | Payment creation time as defined in [RFC 3339](https://datatracker.ietf.org/doc/html/rfc3339#section-5.6) Section 5.6. UTC timezone. |
 | live | private boolean | True if payment made in live mode. False if test mode. |
 | parentId | private string | ID of parent payment|
 | status | private string | Can be either "approved" or "declined" |
