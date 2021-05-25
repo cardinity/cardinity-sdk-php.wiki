@@ -26,50 +26,50 @@ Full list of Exception catch
 
 ```PHP
 <?php
-  
+
 try {
   $payment = $client->call($method);
 } catch (Cardinity\Exception\InvalidAttributeValue $exception $e) {
   foreach ($exception->getViolations() as $key => $violation) {
       array_push($errors, $violation->getPropertyPath() . ' ' . $violation->getMessage());
   }
-}catch (Cardinity\Exception\ValidationFailed $exception) {
+} catch (Cardinity\Exception\ValidationFailed $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Cardinity\Exception\Declined $exception) {
+} catch (Cardinity\Exception\Declined $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Cardinity\Exception\NotFound $exception) {
+} catch (Cardinity\Exception\NotFound $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Cardinity\Exception\NotAcceptable $exception) {
+} catch (Cardinity\Exception\NotAcceptable $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Cardinity\Exception\Forbidden $exception) {
+} catch (Cardinity\Exception\Forbidden $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Cardinity\Exception\InternalServerError $exception) {
+} catch (Cardinity\Exception\InternalServerError $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Cardinity\Exception\MethodNotAllowed $exception) {
+} catch (Cardinity\Exception\MethodNotAllowed $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Cardinity\Exception\ServiceUnavailable $exception) {
+} catch (Cardinity\Exception\ServiceUnavailable $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Cardinity\Exception\Unauthorized $exception) {
+} catch (Cardinity\Exception\Unauthorized $exception) {
   foreach ($exception->getErrors() as $key => $error) {
       array_push($errors, $error['message']);
   }
-}catch (Exception $exception) {
+} catch (Exception $exception) {
   $errors = [
       $exception->getMessage(),
       //$exception->getPrevious()->getMessage()
